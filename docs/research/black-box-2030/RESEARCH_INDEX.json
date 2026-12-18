@@ -1,0 +1,519 @@
+{
+  "schemaVersion": "1.0",
+  "records": [
+    {
+      "researchId": "ilka.research.black-box-2030.2026-12",
+      "title": "BLACK BOX 2030 — autonomous expedition technology / Marine Edition",
+      "status": "REVIEW",
+      "authorityType": "REFERENCE",
+      "topics": [
+        "expedition",
+        "marine",
+        "offline-first",
+        "energy",
+        "local-ai",
+        "LoRa",
+        "diagnostics",
+        "hardware",
+        "NMEA2000",
+        "Signal K"
+      ],
+      "projectRefs": [
+        "ILKA-EXPEDITION-OS-CI"
+      ],
+      "questions": [
+        "Какие реально существующие компоненты целесообразны для автономной экспедиции?",
+        "Как объединить их в переносной компьютер с безопасным подключением к яхте?"
+      ],
+      "confidence": "MEDIUM",
+      "claims": [
+        {
+          "id": "C1",
+          "classification": "SUPPORTED",
+          "text": "Существуют открытые стеки морской телеметрии и локальные mesh-платформы.",
+          "sources": [
+            "nmea",
+            "signal-k",
+            "meshtastic"
+          ]
+        },
+        {
+          "id": "C2",
+          "classification": "INFERENCE",
+          "text": "Раздельные автономное ядро и морской шлюз снижают связанность и облегчают перенос между средами.",
+          "sources": [
+            "halpi2",
+            "actisense",
+            "yacht-devices"
+          ]
+        },
+        {
+          "id": "C3",
+          "classification": "UNKNOWN",
+          "text": "Одна готовая конфигурация достигает требуемой автономности и пригодности к морской эксплуатации.",
+          "sources": []
+        }
+      ],
+      "counterClaims": [
+        {
+          "text": "Дополнительные вычисления повышают потребление и тепловыделение; источник питания не эквивалентен потреблению."
+        },
+        {
+          "text": "Краудфандинг не гарантирует доставку, безопасность или поддерживаемость."
+        },
+        {
+          "text": "Read-only в приложении не доказывает аппаратную изоляцию или отсутствие передачи на шину."
+        }
+      ],
+      "sources": [
+        {
+          "id": "device-1",
+          "title": "Flipper Zero",
+          "url": "https://flipper.net/products/flipper-zero",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-2",
+          "title": "Seeed SenseCAP T1000-E",
+          "url": "https://www.seeedstudio.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-3",
+          "title": "LILYGO T-Echo",
+          "url": "https://lilygo.cc/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-4",
+          "title": "LILYGO T-Deck Plus",
+          "url": "https://lilygo.cc/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-5",
+          "title": "RAK WisBlock",
+          "url": "https://www.rakwireless.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-6",
+          "title": "Motorola T82 Extreme (пара)",
+          "url": "https://www.motorolasolutions.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-7",
+          "title": "Tecsun PL-330",
+          "url": "https://www.tecsun.com.cn/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-8",
+          "title": "Garmin inReach Mini 2",
+          "url": "https://www.garmin.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-9",
+          "title": "Garmin eTrex SE",
+          "url": "https://www.garmin.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-10",
+          "title": "EcoFlow RIVER 3",
+          "url": "https://eu.ecoflow.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-11",
+          "title": "EcoFlow 110W Solar",
+          "url": "https://eu.ecoflow.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-12",
+          "title": "Anker 737 Power Bank",
+          "url": "https://www.anker.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-13",
+          "title": "XTAR VC4SL",
+          "url": "https://www.xtar.cc/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-14",
+          "title": "Nitecore NU25 UL",
+          "url": "https://www.nitecore.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-15",
+          "title": "PocketPD",
+          "url": "https://www.crowdsupply.com/centylab/pocketpd",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-16",
+          "title": "Raspberry Pi Zero 2 W kit",
+          "url": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-17",
+          "title": "Raspberry Pi 5 8 GB",
+          "url": "https://www.raspberrypi.com/products/raspberry-pi-5/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-18",
+          "title": "M5Stack Cardputer ADV",
+          "url": "https://docs.m5stack.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-19",
+          "title": "Samsung T7 Shield 1 TB",
+          "url": "https://www.samsung.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-20",
+          "title": "GL.iNet Beryl AX",
+          "url": "https://www.gl-inet.com/products/gl-mt3000/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-21",
+          "title": "ShaRPiKeebo",
+          "url": "https://www.crowdsupply.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-22",
+          "title": "Beelink S12 Pro N100 16 GB",
+          "url": "https://www.bee-link.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-23",
+          "title": "UNI-T UT139C",
+          "url": "https://meters.uni-trend.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-24",
+          "title": "Pinecil V2",
+          "url": "https://pine64.org/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-25",
+          "title": "iFixit Mako",
+          "url": "https://www.ifixit.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-26",
+          "title": "FNIRSI DSO-TC3",
+          "url": "https://www.fnirsi.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-27",
+          "title": "Power-Z KM003C",
+          "url": "https://www.chargerlab.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-28",
+          "title": "Kidde K10LLDCO",
+          "url": "https://www.kidde.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-29",
+          "title": "Aranet4 Home",
+          "url": "https://aranet.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-30",
+          "title": "Radiacode 103",
+          "url": "https://www.radiacode.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-31",
+          "title": "Flipper One",
+          "url": "https://flipper.net/pages/flipper-one",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-32",
+          "title": "Mecha Comet",
+          "url": "https://hub.mecha.so/preorder",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-33",
+          "title": "M5Stack CardputerZero",
+          "url": "https://docs.m5stack.com/en/CardputerZero",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-34",
+          "title": "HackberryPi CM5",
+          "url": "https://github.com/ZitaoTech/HackberryPiCM5",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-35",
+          "title": "uConsole CM5 8 GB",
+          "url": "https://sapsan-sklep.pl/products/uconsole-kit-cm5",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-36",
+          "title": "TypixDeck",
+          "url": "https://www.kickstarter.com/projects/typixnode/typixdeck-a-palm-sized-linux-computer",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-37",
+          "title": "CG Deck",
+          "url": "https://mogozen.com/CGDeck",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-38",
+          "title": "PocketMage",
+          "url": "https://www.crowdsupply.com/talisman-design/pocketmage",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-39",
+          "title": "Raspberry Pi AI HAT+ 2",
+          "url": "https://www.raspberrypi.com/products/ai-hat-plus-2/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-40",
+          "title": "M5Stack AI Pyramid Pro",
+          "url": "https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-41",
+          "title": "LattePanda IOTA",
+          "url": "https://docs.lattepanda.com/content/iota_edition/specification/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-42",
+          "title": "Wio Tracker L2 Pro",
+          "url": "https://meshtastic.org/docs/hardware/devices/seeed-studio/wio-series/tracker-l2-pro/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-43",
+          "title": "RAK WisMesh Pocket V2",
+          "url": "https://hexaspot.com/products/wismesh-pocket-v2-ready-to-use-meshtastic-device",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-44",
+          "title": "SenseCAP Solar Node P1 Pro",
+          "url": "https://wiki.seeedstudio.com/meshtastic_solar_node/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-45",
+          "title": "CTRL Energy ZERO",
+          "url": "https://nomorezero.com/",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-46",
+          "title": "PocketPD (повтор позиции 15)",
+          "url": "https://www.crowdsupply.com/centylab/pocketpd",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-47",
+          "title": "Openterface KVM-GO",
+          "url": "https://www.crowdsupply.com/techxartisan/openterface-kvm-go",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "device-48",
+          "title": "TOPDON TC001 Max",
+          "url": "https://eu.topdon.com/en-ie/products/tc001-max",
+          "type": "vendor_or_project_discovery",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "nmea",
+          "title": "NMEA 2000",
+          "url": "https://www.nmea.org/nmea-2000.html",
+          "type": "primary_documentation_pointer",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "signal-k",
+          "title": "Signal K installation",
+          "url": "https://signalk.org/installation/",
+          "type": "primary_documentation_pointer",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "halpi2",
+          "title": "HALPI2 documentation",
+          "url": "https://docs.hatlabs.fi/halpi2/",
+          "type": "primary_documentation_pointer",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "halpi2-shop",
+          "title": "HALPI2 shop",
+          "url": "https://shop.hatlabs.fi/products/halpi2-computer",
+          "type": "primary_documentation_pointer",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "macarthur",
+          "title": "MacArthur NMEA2000",
+          "url": "https://macarthur-hat-documentation.readthedocs.io/en/latest/nmea2000.html",
+          "type": "primary_documentation_pointer",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "power-nmea",
+          "title": "NMEA power",
+          "url": "https://docs.hatlabs.fi/nmea2000/powering_devices/",
+          "type": "primary_documentation_pointer",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "victron",
+          "title": "Victron NMEA",
+          "url": "https://www.victronenergy.com/live/ve.can:nmea-2000:start",
+          "type": "primary_documentation_pointer",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "opencpn",
+          "title": "OpenCPN",
+          "url": "https://www.opencpn.org/OpenCPN/info/about.html",
+          "type": "primary_documentation_pointer",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "actisense",
+          "title": "Actisense W2K-1",
+          "url": "https://actisense.com/knowledge-base/nmea-2000/w2k-1-nmea-2000-to-wifi-gateway/nmea-2000-actisense-output-format/",
+          "type": "primary_documentation_pointer",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "yacht-devices",
+          "title": "Yacht Devices gateway",
+          "url": "https://yachtdevices.eu/nmea-2000-wi-fi-gateway/",
+          "type": "primary_documentation_pointer",
+          "verification": "historical_reference_not_revalidated"
+        },
+        {
+          "id": "meshtastic",
+          "title": "Meshtastic firmware",
+          "url": "https://github.com/meshtastic/firmware",
+          "type": "primary_documentation_pointer",
+          "verification": "historical_reference_not_revalidated"
+        }
+      ],
+      "limitations": [
+        "Нет стендовых испытаний, подтверждённого BOM и сертификации.",
+        "Цены и статусы сохранены как ориентиры из обсуждения; не переаудированы на дату записи.",
+        "Для части исходных карточек сохранились только ссылки производителя, измерения и полные доказательства требуют восстановления.",
+        "Нет физического проекта яхты или подтверждённой интеграции с ILKA."
+      ],
+      "applicability": {
+        "relation": "REFERENCE_ONLY",
+        "candidate": "Supplementary autonomous expedition tool; not replacement or domain change",
+        "dossier": "technology-catalogue.v0.1.md",
+        "hypothesis": "vision-scope.v0.1.md",
+        "proposal": "change-proposal.v0.1.md"
+      },
+      "checkedAt": "2026-12-18",
+      "recheckAfter": "2027-01-18",
+      "usePolicy": {
+        "mayInform": [
+          "research",
+          "hypotheses",
+          "change proposals",
+          "test plans"
+        ],
+        "mayNotDirectlyModify": [
+          "PRODUCT",
+          "DOMAIN",
+          "ARCHITECTURE",
+          "DESIGN",
+          "APPROVED_STATE",
+          "Result lifecycle",
+          "release state"
+        ],
+        "sourceCitationRequired": true,
+        "counterEvidenceRequiredForStrongClaims": true
+      }
+    }
+  ]
+}
